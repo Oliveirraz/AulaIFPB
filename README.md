@@ -9,4 +9,4 @@ Repositório com os exemplos, anotações e código desenvolvidos em aula para c
 
 ## Estrutura do projeto
 - `src/` — Código-fonte organizado por camadas
-- `docs/` — Materiais de apoio e anotações da aula *(opcional)*
+- `docs/` — Materiais de apoio e anotações da aula
