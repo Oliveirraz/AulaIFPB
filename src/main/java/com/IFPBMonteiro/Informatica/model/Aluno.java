@@ -23,6 +23,13 @@ public class Aluno {
 
     }
 
+    public Aluno(String nome, int faltas, double nota){
+        this.faltas = faltas;
+        this.nome = nome;
+        this.nota = nota;
+
+    }
+
     public Long getId() {
         return id;
     }
